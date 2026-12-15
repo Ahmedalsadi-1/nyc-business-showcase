@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="nyc-business-showcase">
+<rect width="1024" height="1024" rx="222" fill="#19191b"/>
+<g fill="#f1e6d6">
+<path d="M453 237C605 431 656 487 888 503C730 533 735 589 832 755C660 579 580 501 426 508C551 471 581 423 453 237Z"/><path d="M311 623C118 690 120 640 230 566C376 459 653 292 736 291C776 287 745 342 712 384C781 326 862 235 787 234C659 227 214 527 144 602C58 696 180 683 311 623Z"/>
+<circle cx="322" cy="290" r="37"/></g>
+<g stroke="#19191b" stroke-width="15" stroke-linejoin="round" fill="none" stroke-linecap="round" transform="translate(633 512) scale(0.88)">
+<path d="M-55 36H55M-47 33V-7H-17V33M-17 28V-32H13V26M-2 -32V-50M13 -16H43V32"/></g></svg>
